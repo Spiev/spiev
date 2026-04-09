@@ -11,11 +11,15 @@ lived – not just documented.
 
 ## 🔧 Stack
 
-| Cloud | Platform | DevOps | On-Prem |
+
+| Cloud | Platform & DevOps | OS & Infra | Security & Tools |
 |---|---|---|---|
-| Azure | Kubernetes | GitHub Actions | Active Directory |
-| AWS | Docker | GitOps | Windows Server |
-| Hybrid Cloud | Terraform/OpenTofu | CI/CD | Network & Security |
+| Azure | Kubernetes (k3s) | CachyOS (daily driver) | Fail2ban |
+| AWS | Docker | Ubuntu (Raspberry Pi) | SSL/Let's Encrypt |
+| Hybrid Cloud | Terraform/OpenTofu | Linux (general) | YubiKey / FIDO2 |
+| | GitHub Actions | Nginx Reverse Proxy | Pi-hole (DNS) |
+| | GitOps / CI/CD | | Restic Backups |
+| | Ansible | | WireGuard VPN |
 
 ---
 
@@ -38,3 +42,4 @@ Not everything is perfect, but it runs. 😄
 ## 📫 Contact
 
 githubspiev@gmail.com
+
